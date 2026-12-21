@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+    <classes>
+      <class name="com.fitness.tests.BaseTest"/>
+      
+      <class name="com.fitness.tests.HomePageTest"/>
+
+      <class name="com.fitness.tests.NavigationTest"/>
+
+      <class name="com.fitness.tests.LoginPageTest"/>
+
+      <class name="com.fitness.tests.RegistrationLinkTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
